@@ -10,5 +10,31 @@
 *.log.*
 *.sig
 
+#Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+
+# Environment variables 
+.env
+.env.*
+
+# Node 
+node_modules/
+dist/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+
 pkg/
 src/
